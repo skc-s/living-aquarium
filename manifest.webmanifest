@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "lang": "ja",
+  "name": "生きものアクアリウム",
+  "short_name": "アクアリウム",
+  "description": "眺めて育てる小さな水槽。Feed, discover and raise aquatic life.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color":"#04283b",
+  "theme_color":"#06384c",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"icons/mask-192.png","sizes":"192x192","type":"image/png","purpose":"maskable"},
+    {"src":"icons/mask-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
